@@ -62,7 +62,7 @@ The [Instagram guide](apps/instagram/README.md) covers manual sessions, extracti
 | Browser login helper is unavailable | Run `npm ci` inside `apps/instagram/api` and ensure Google Chrome is installed. Catalog browsing needs neither. |
 | An API request fails | Review authentication, app version, request context, and operation evidence. A recovered route may require unsupported headers, signing, permissions, or challenge completion. |
 
-The [REA web application](web/README.md) lives in `web/`: an AstroWind interface, Cognito-backed service, isolated analysis worker, and AWS templates. Its setup and verification status are documented separately from the app-specific research workbenches.
+The [REA web application](web/README.md) lives in `web/`: an AstroWind interface, Cognito-backed service, isolated analysis worker, and AWS templates. Its setup and verification status are documented separately from the app-specific research workbenches. The hosted demo is currently paused because the server costs money to run; `re.beehivewebstudio.com` redirects here.
 
 ## Device traffic research
 
